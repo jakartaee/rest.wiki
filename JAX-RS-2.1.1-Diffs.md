@@ -1,6 +1,6 @@
 ## Summary of changes
 
-* Fix typos and invalid HTML
+* Fixed typos and invalid HTML
 * Clarify use of `@Provider`
 
 ## Actual diff excluding pom
