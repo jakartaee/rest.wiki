@@ -1,11 +1,12 @@
-Summary of Changes
+## Summary of changes
 
 * Fix typos and invalid HTML
 * Clarify use of `@Provider`
 
-Actual diff excluding pom
+## Actual diff excluding pom
 
-`diff --git a/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java b/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java
+```
+diff --git a/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java b/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java
 index ed85ac5..de5b182 100644
 --- a/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java
 +++ b/jaxrs-api/src/main/java/javax/ws/rs/FormParam.java
@@ -104,4 +105,4 @@ index 69435a0..cbb6d54 100644
   * creating an {@link javax.ws.rs.client.Invocation.Builder} or a
   * {@link javax.ws.rs.client.WebTarget}.</p>
   *
-`
+```
