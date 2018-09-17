@@ -2,4 +2,4 @@ This page lists implementations of JAX-RS. The list is not comprehensive. Please
 
 * [Jersey](https://github.com/eclipse-ee4j/jersey)
 * [CXF](https://github.com/apache/cxf)
-* [RESTeasy](https://github.com/resteasy/Resteasy)
+* [RESTEasy](https://github.com/resteasy/Resteasy)
