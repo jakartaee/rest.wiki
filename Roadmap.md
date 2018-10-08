@@ -1,11 +1,10 @@
 # Release Schedule
 
 ## Latest Release ##
-* **[JAX-RS 2.1.1](https://github.com/eclipse-ee4j/jaxrs-api/milestone/7)** - PUBLISHED - 2018-09-10 - JAX-RS 2.1 plus bug fixes
+* **[JAX-RS 2.1.2](https://github.com/eclipse-ee4j/jaxrs-api/milestone/8)** - PUBLISHED - 2018-10-06 - JAX-RS 2.1.1 plus bug fixes *using `jakarta.*` prefixed [Maven coordinates](https://search.maven.org/search?q=g:jakarta.ws.rs%20a:jakarta.ws.rs-api).
 
 ## Further Plan ##
 **The information below is _preliminary_ and _subject to ongoing change_!**
-* **JAX-RS 2.1.2** - PLANNED - (Autumn 2018) - More or less JAX-RS 2.1.1 with "Jakarta" Maven group ID (requested by Jakarta Spec Committee, but still under discussion by the EE4J PMC)
 * **JAX-RS 2.2** - IN PROGRESS - (Autumn 2018) - More or less `master` plus Java SE Bootstrap API
 * **JAX-RS 2.3** - PLANNED - (Winter 2018) - _Deprecating_ `@Context`: Impementors MUST provide CDI; applications MAY use CDI.
 * **JAX-RS 2.4** - PLANNED - (Springtime 2019) - JPMS, Java 9+
