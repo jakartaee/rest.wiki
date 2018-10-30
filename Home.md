@@ -1,1 +1,1 @@
-Welcome to the jaxrs-api wiki!
+Welcome to the **JAX-RS** wiki!
