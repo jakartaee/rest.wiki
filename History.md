@@ -1,5 +1,7 @@
-## Changelog
+# [2.1.2](https://github.com/eclipse-ee4j/jaxrs-api/milestone/8?closed=1)
+* Maven Coordinates now `jakarta.ws.rs:jakarta.ws.rs-api`
 
+# [2.1.1](https://github.com/eclipse-ee4j/jaxrs-api/milestone/7?closed=1)
 * Clarified Javadoc in `FormParam.java`
 * Clarified use of `@Provider` in Javadoc of `ClientRequestFilter.java` and `ClientResponseFilter.java`
 * Fixed HTML in Javadoc of `AsyncResponse.java`
