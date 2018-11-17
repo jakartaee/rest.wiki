@@ -25,3 +25,8 @@ Due to Github platform restrictions, a committer technically cannot review PRs o
 ## Enforcing Github reviews
 
 PR reviews happen using the Github PR Review tool. The platform will technically enforce a minimum of +2, but a PR is assumed to be accepted only when having +3 or more committer votes. Contributor votes are not counted.
+
+## Assignees
+
+The assignees are the sole ones to further manage / implement / merge an issue. Always ask the assignees before acting.
+*This prevents confusion and double work. If you want to be assignee but there already is one, you should ask the current assignee first but not directly add yourself. This is polite and prevents irritiation.*
