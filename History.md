@@ -1,3 +1,6 @@
+# [2.1.3](https://github.com/eclipse-ee4j/jaxrs-api/milestone/9?closed=1)
+* Maven dependencies now `jakarta` instead of `javax`.
+
 # [2.1.2](https://github.com/eclipse-ee4j/jaxrs-api/milestone/8?closed=1)
 * Maven Coordinates now `jakarta.ws.rs:jakarta.ws.rs-api`
 
