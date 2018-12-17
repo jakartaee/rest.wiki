@@ -1,7 +1,7 @@
 # Release Schedule
 
 ## Latest Release ##
-* **[JAX-RS 2.1.4](https://github.com/eclipse-ee4j/jaxrs-api/milestone/10)** - STAGED - 2018-12-15 - JAX-RS 2.1.3 plus bug fixes.
+* **[JAX-RS 2.1.4](https://github.com/eclipse-ee4j/jaxrs-api/milestone/10)** - PUBLISHED - 2018-12-15 - JAX-RS 2.1.3 plus bug fixes.
 
 ## Further Plan ##
 **The information below is _preliminary_ and _subject to ongoing change_!**
