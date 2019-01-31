@@ -1,3 +1,6 @@
+# [2.1.5](https://github.com/eclipse-ee4j/jaxrs-api/milestone/11?closed=1)
+* Bundling corrections.
+
 # [2.1.4](https://github.com/eclipse-ee4j/jaxrs-api/milestone/10?closed=1)
 * Bundling corrections.
 
