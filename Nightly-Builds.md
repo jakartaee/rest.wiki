@@ -11,7 +11,7 @@
         <enabled>true</enabled>
       </snapshots>
       <id>repo.eclipse.org</id>
-      <name>Codehaus Snapshots</name>
+      <name>Eclipse Snapshots</name>
       <url>https://repo.eclipse.org/content/repositories/snapshots</url>
     </repository>
   </repositories>
