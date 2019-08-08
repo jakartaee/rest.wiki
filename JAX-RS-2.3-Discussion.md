@@ -5,5 +5,6 @@ _Use this page to discuss proposals for JAX-RS 2.3 API. The main goal of this re
 # Proposed Changes
 * Implementations MUST support `@Inject`.
 * Application MAY use `@Inject`.
+* Support for `ContextResolver<Jsonb>`
 # Open Questions
 * Implementations MUST bring a bundled CDI 2.0 implementation? Alternative is that application has choice of CDI 2.0 implementation and JAX-RS implementation MUST provide a CDI 2.0 Extension to support it.
