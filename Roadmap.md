@@ -5,8 +5,8 @@
 
 ## Further Plan ##
 **The information below is _preliminary_ and _subject to ongoing change_!**
-* **JAX-RS 3.0** - IN PROGRESS - (Q2/Q3 2020) - New package namespace `jakarta.ws.rs` plus non-API changes (i.e. TCK fixes, Javadoc/spec clarifications, etc.).
-* **JAX-RS 3.1** - PLANNED - (Q2/Q3 2020) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Consider support for Multipart.
+* **JAX-RS 3.0** - IN PROGRESS - (Q2 or Q3 2020) - New package namespace `jakarta.ws.rs` plus non-API changes (i.e. TCK fixes, Javadoc/spec clarifications, etc.).
+* **JAX-RS 3.1** - PLANNED - (Q2 or Q3 2020) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Consider support for Multipart.
 * **JAX-RS 3.2** - PLANNED - (TBD) - JPMS, Java 9+
 * **JAX-RS 4.0** - PLANNED (2021) - _Removing_ `@Context`: Applications MUST use CDI
 * **JAX-RS 4.1** - PLANNED (TBD) - Support for Flow API, _possibly_ NIO
