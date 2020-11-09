@@ -1,11 +1,11 @@
 # Release Schedule
 
-## Latest Release ##
-* **[JAX-RS 2.1.6](https://github.com/eclipse-ee4j/jaxrs-api/milestone/12)** - PUBLISHED - 2019-08-09 - JAX-RS 2.1.5 plus changes for Jakarta EE 8 release.
+## Latest Releases ##
+* **[JAX-RS 2.1.6](https://github.com/eclipse-ee4j/jaxrs-api/milestone/12?closed=1)** - PUBLISHED - 2019-08-09 - JAX-RS 2.1.5 plus changes for Jakarta EE 8 release.
+* **[JAX-RS 3.0](https://github.com/eclipse-ee4j/jaxrs-api/milestone/6?closed=1)** - PUBLISHED - 2019-11-05 - New package namespace `jakarta.ws.rs` plus non-API changes (i.e. TCK fixes, Javadoc/spec clarifications, etc.).
 
 ## Further Plan ##
 **The information below is _preliminary_ and _subject to ongoing change_!**
-* **JAX-RS 3.0** - IN PROGRESS - (Q4 2020) - New package namespace `jakarta.ws.rs` plus non-API changes (i.e. TCK fixes, Javadoc/spec clarifications, etc.).
 * **JAX-RS 3.1** - PLANNED - (Q1 2021) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Consider support for Multipart.
 * **JAX-RS 3.2** - PLANNED - (TBD) - JPMS, Java 9+
 * **JAX-RS 4.0** - PLANNED (Q4 2021) - _Removing_ `@Context`: Applications MUST use CDI
