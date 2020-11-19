@@ -8,7 +8,7 @@
 **The information below is _preliminary_ and _subject to ongoing change_!**
 * **JAX-RS 3.1** - PLANNED - (Q1 2021) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Consider support for Multipart.
 * **JAX-RS 3.2** - PLANNED - (TBD) - JPMS, Java 9+
-* **JAX-RS 4.0** - PLANNED (Q4 2021) - _Removing_ `@Context`: Applications MUST use CDI
+* **JAX-RS 4.0** - PLANNED (Q4 2021) - _Removing_ `@Context`: Applications MUST use CDI. Likely targeting Jakarta EE 10.
 * **JAX-RS 4.1** - PLANNED (TBD) - Support for Flow API, _possibly_ NIO
 
 If you think there is an _essential_ target missing, please [file an issue](https://github.com/eclipse-ee4j/jaxrs-api/issues/new).
