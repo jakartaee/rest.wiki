@@ -8,3 +8,5 @@ _Use this page to discuss proposals for Jakarta REST 3.1 API. The main goal of t
 * Support for `ContextResolver<Jsonb>`
 # Open Questions
 * Implementations MUST bring a bundled CDI 2.0 implementation? Alternative is that application has choice of CDI 2.0 implementation and Jakarta REST implementation MUST provide a CDI 2.0 Extension to support it.
+
+(See discussion at https://github.com/eclipse-ee4j/jaxrs-api/issues/930)
