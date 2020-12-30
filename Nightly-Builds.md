@@ -10,9 +10,9 @@
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
-      <id>repo.eclipse.org</id>
-      <name>Eclipse Snapshots</name>
-      <url>https://repo.eclipse.org/content/repositories/snapshots</url>
+      <id>jakarta-snapshots</id>
+      <name>Jakarta Snapshots</name>
+      <url>https://jakarta.oss.sonatype.org/content/repositories/snapshots/jakarta/ws/rs/jakarta.ws.rs-api</url>
     </repository>
   </repositories>
 </project>
