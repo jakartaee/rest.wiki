@@ -6,8 +6,8 @@
 
 ## Further Plan ##
 **The information below is _preliminary_ and _subject to ongoing change_!**
-* **Jakarta REST 3.1** - PLANNED - (Q1 2021) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Consider support for Multipart.
-* **Jakarta REST 3.2** - PLANNED - (TBD) - JPMS, Java 9+
+* **Jakarta REST 3.1** - PLANNED - (Q3 2021) - [release page](https://jakarta.ee/specifications/restful-ws/3.1/) - Java SE Bootstrap API. _Deprecating_ `@Context`: Implementors MUST provide CDI; applications MAY use CDI. Support for `ContextResolver<Jsonb>`. Support for Multipart request/responses. Automatic loading of provider extensions.
+* **Jakarta REST 3.2** - PLANNED - (TBD) - JPMS, Java 9+, possible type-safe REST client API.
 * **Jakarta REST 4.0** - PLANNED (Q4 2021) - _Removing_ `@Context`: Applications MUST use CDI. Likely targeting Jakarta EE 10.
 * **Jakarta REST 4.1** - PLANNED (TBD) - Support for Flow API, _possibly_ NIO
 
