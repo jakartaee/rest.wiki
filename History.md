@@ -1,3 +1,6 @@
+# [3.0.0](https://github.com/eclipse-ee4j/jaxrs-api/milestone/6?closed=1)
+* Changes for Jakarta EE 9 release.
+
 # [2.1.6](https://github.com/eclipse-ee4j/jaxrs-api/milestone/12?closed=1)
 * Changes for Jakarta EE 8 release.
 
