@@ -40,7 +40,7 @@ Occasionally there may be a need for the community to collaborate and develop ch
 ### What is a Working Branch?
 
 * A working branch is a branch created for accelerated development and prototyping purposes
-* A branch must receives 3 committer +1 votes (and no -1 votes) before being designated as a working branch.
+* A branch must receive 3 committer +1 votes (and no -1 votes) before being designated as a working branch.
 * A working branch does not correspond directly to any documented release plan.
 * Content in a working branch will need full approval via the Committer Conventions above before being added to the master/release/main branch or any branch corresponding to a documented release plan.
 * Active working branches will be listed [here.](https://github.com/jakartaee/rest/wiki/Jakarta-Rest-Working-Branches)
