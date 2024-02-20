@@ -32,3 +32,19 @@ PR reviews happen using the Github PR Review tool. The platform will technically
 
 The assignees are the sole ones to further manage / implement / merge an issue. Always ask the assignees before acting.
 *This prevents confusion and double work. If you want to be assignee but there already is one, you should ask the current assignee first but not directly add yourself. This is polite and prevents irritiation.*
+
+## Exceptions to Committer Conventions for Working Branches
+
+Occasionally there may be a need for the community to collaborate and develop changes for the purposes of prototyping etc. In those cases a “working branch” may be created that will be managed with exceptions to the conventions stated above.
+
+### What is a Working Branch?
+
+* A working branch is a branch created for accelerated development and prototyping purposes
+* A branch must receives 3 committer +1 votes (and no -1 votes) before being designated as a working branch.
+* A working branch does not correspond directly to any documented release plan.
+* Content in a working branch will need full approval via the Committer Conventions above before being added to the master/release/main branch or any branch corresponding to a documented release plan.
+
+### Working Branch Exceptions
+
+* There will be no minimum wait time to merge / close PRs.
+* PRs may be merged / closed following review and approval by at least one committer (other than the submitter themself).
