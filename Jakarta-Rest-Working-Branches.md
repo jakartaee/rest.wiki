@@ -2,3 +2,4 @@ Occasionally there may be a need for the community to collaborate and develop ch
 
 * [release-3.2](https://github.com/jakartaee/rest/tree/release-3.2): Intended to prototype deprecation of @Context injection supporting an alternative implementation.
 
+See the [Committer Conventions](https://github.com/jakartaee/rest/wiki/Committer-Conventions) for details.
