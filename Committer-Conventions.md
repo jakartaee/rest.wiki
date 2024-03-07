@@ -14,7 +14,7 @@ Note that only _**committer**_ votes are counted.
 
 (1) Minimum two *full* weeks is **default**.
 
-(2) For non-API, non-spec, non-javadoc changes (e.g., pom, travis, checkstyle, etc), a proposal to fast track the PR is **requested at submission** time. If a fast tracked PR receives 3 committer +1 votes (and no -1), it can be merged immediately provided at least 1 day has passed since its submission.
+(2) For non-API, non-spec, non-javadoc changes (e.g., pom, travis, checkstyle, etc), and any pure bug fix, a proposal to fast track the PR is **requested at submission** time. If a fast tracked PR receives 3 committer +1 votes (and no -1), it can be merged immediately provided at least 1 day has passed since its submission.
 
 ## Self-Assigned PRs and Issues
 
