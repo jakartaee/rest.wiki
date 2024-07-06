@@ -1,3 +1,6 @@
+# [4.0.0](https://github.com/jakartaee/rest/milestone/5)
+* Changes for Jakarta EE 10 release.
+
 # [3.1.0](https://github.com/jakartaee/rest/milestone/14)
 * Java SE Bootstrap API - [Issue #509](https://github.com/eclipse-ee4j/jaxrs-api/issues/509)
 * Support for multipart media type - [Issue #418](https://github.com/eclipse-ee4j/jaxrs-api/issues/418)
