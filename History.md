@@ -1,3 +1,10 @@
+# [3.1.0](https://github.com/jakartaee/rest/milestone/14)
+* Java SE Bootstrap API - [Issue #509](https://github.com/eclipse-ee4j/jaxrs-api/issues/509)
+* Support for multipart media type - [Issue #418](https://github.com/eclipse-ee4j/jaxrs-api/issues/418)
+* Better alignment with JSON-B - [Issue #742](https://github.com/eclipse-ee4j/jaxrs-api/issues/742)
+* Automatic loading of provider extensions - [Issue #751](https://github.com/eclipse-ee4j/jaxrs-api/issues/751)
+* Deprecation of `@Context` in preparation for better alignment with CDI
+
 # [3.0.0](https://github.com/eclipse-ee4j/jaxrs-api/milestone/6?closed=1)
 * Changes for Jakarta EE 9 release.
 
